@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meu site de página única em HTML e CSS">
+    <meta name="keywords" content="site, página única, HTML, CSS, portfólio">
+    <meta name="robots" content="index, follow">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="author" content="Ana Luiza de Morais Bellini">
+    <title>Meu Site de Página Única</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <a href="#hero" class="logo">MeuSite</a>
+            <nav class="main-nav" id="navbar">
+                <ul>
+                    <li><a href="#gallery">Galeria</a></li>
+                    <li><a href="#testimonials">Depoimentos</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">☰</button>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">Bem-vindo ao Nosso Espaço Criativo</h1>
+                <p class="hero-subtitle">Onde ideias incríveis ganham vida.</p>
+                <a href="#contact" class="hero-button">Entre em Contato</a>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery-section">
+            <div class="container">
+                <h2 class="section-title">Nossa Galeria</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item"><img src="assets/img/image01.jpeg" alt="Imagem de um computador com codigos coloridos"></div>
+                    <div class="gallery-item"><img src="assets/img/image02.jpeg" alt="Imagem de um computador com codigos coloridos"></div>
+                    <div class="gallery-item"><img src="assets/img/image03.jpeg" alt="Imagem de um computador com codigos coloridos"></div>
+                    <div class="gallery-item"><img src="assets/img/image004.jpeg" alt="Imagem de um computador com codigos coloridos"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials-section">
+            <div class="container">
+                <h2 class="section-title">O Que Dizem Sobre Nós</h2>
+                <div class="testimonials-grid">
+                    <article class="testimonial-card">
+                        <img src="assets/img/image3.jpeg" alt=" foto de Ana Luiza de Morais Bellini" class="testimonial-avatar">
+                        <blockquote>“Trabalho impecável e criativo. Transformaram minha ideia em realidade!”
+                        </blockquote>
+                        <cite>Ana Luiza de Morais Bellini</cite>
+                    </article>
+                    <article class="testimonial-card">
+                        <img src="assets/img/foto_do_gregory.enc" alt="Foto de Gregory Klaus" class="testimonial-avatar">
+                        <blockquote>“Profissionalismo e entrega no prazo. Superou minhas expectativas.”</blockquote>
+                        <cite>Gregory Klaus</cite>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="form-container">
+                <h2 class="section-title">Fale Conosco</h2>
+                <form>
+                    <div class="form-group">
+                        <label for="name">Nome</label>
+                        <input type="text" id="name" name="user_name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="user_email">
+                    </div>
+                    <button type="submit" class="submit-button">Enviar</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Ana Luiza Bellini Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
